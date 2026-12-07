@@ -1,0 +1,362 @@
+{
+  "policy": "Observed local file digests, not upstream signed checksums",
+  "paddlex": "3.8.0",
+  "models": {
+    "PaddleOCR-VL-1.8": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PaddleOCR-VL-1.8_infer.tar",
+      "files": {
+        "added_tokens.json": {
+          "bytes": 25435,
+          "sha256": "d6c4f5455c5a5f4fe27fc12fcb48e1823829ace3cf43c64fd9f08199e0c91a73"
+        },
+        "chat_template.jinja": {
+          "bytes": 1474,
+          "sha256": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8"
+        },
+        "config.json": {
+          "bytes": 2059,
+          "sha256": "42782b69dc7472529b587092206886bee34a46dfa20f26310d66a2d9e66090d8"
+        },
+        "configuration_paddleocr_vl.py": {
+          "bytes": 8104,
+          "sha256": "753dd93654c3a9c8c85a3eaee1e3092dd12591b0f2dce0305e1abfb7a41ff160"
+        },
+        "generation_config.json": {
+          "bytes": 133,
+          "sha256": "f688e88f7f102d267e2d4b774b521f019f92ad279ad4b9cfbf7d1fd9f6abd28c"
+        },
+        "image_processing_paddleocr_vl.py": {
+          "bytes": 25032,
+          "sha256": "a4fa521b9cb16e207f94b7f2d16427771776dfc634420d319fc4916ee58049ec"
+        },
+        "inference.yml": {
+          "bytes": 43,
+          "sha256": "3e94fc4aa69fefdab01d6b7c42dc6e36826650de362354583c7d24f3d56477f8"
+        },
+        "LICENSE": {
+          "bytes": 11376,
+          "sha256": "b8c4d7deccd236af023af1c88c4d4e8f0fc2f41914e0fb23a3ec9678fb5a8456"
+        },
+        "model.safetensors": {
+          "bytes": 1917255968,
+          "sha256": "f81de9c1db9fa5efcc0e7b330ae139303293706c071bbaeea2b0e8cd21c66b61"
+        },
+        "modeling_paddleocr_vl.py": {
+          "bytes": 103889,
+          "sha256": "c5013dff57ca8b87dc1de64d0fd839a44313de09d230a4fb2d08289d2cad5111"
+        },
+        "preprocessor_config.json": {
+          "bytes": 641,
+          "sha256": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e"
+        },
+        "processing_paddleocr_vl.py": {
+          "bytes": 12253,
+          "sha256": "e29cb1e5f275f2bd3ce051bd5c9983a33894e693b2823a0e13d4c07c8c4f9e13"
+        },
+        "processor_config.json": {
+          "bytes": 137,
+          "sha256": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0"
+        },
+        "README.md": {
+          "bytes": 21,
+          "sha256": "3e0e15fa0c5cc81675bd69af8eb469d128a725c1a7bfc71f03b7877b7b650567"
+        },
+        "special_tokens_map.json": {
+          "bytes": 1152,
+          "sha256": "215bf3a1b155fafe3497f8790bedf280af92d29c2f0286c2f87a5c78baff8f7c"
+        },
+        "tokenizer.json": {
+          "bytes": 11189060,
+          "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d"
+        },
+        "tokenizer.model": {
+          "bytes": 1614363,
+          "sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df"
+        },
+        "tokenizer_config.json": {
+          "bytes": 186948,
+          "sha256": "60a639c9e6933f4b4f14fa53a57bc15eb3d14ea6909637577582c27975d37c23"
+        }
+      }
+    },
+    "PP-DocBlockLayout": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-DocBlockLayout_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 1081363,
+          "sha256": "abea237f1e53d3dc3bf7ea1321dfebe78552a6070e567dfc94028b622fd575e8"
+        },
+        "inference.pdiparams": {
+          "bytes": 128841073,
+          "sha256": "0ab733dcabfee41517b68b37fde4c696129b88096a93f8b9d8feaa43c27c8942"
+        },
+        "inference.yml": {
+          "bytes": 1619,
+          "sha256": "3d3d5035825b1a2de3348c646e463798d85b9f8c7c5155a81757172261036e1b"
+        }
+      }
+    },
+    "PP-DocLayout_plus-L": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-DocLayout_plus-L_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 1081621,
+          "sha256": "99bd09c0a1b9e88d35c65c305b91711d98055fc94b4a6eecd50da02e04729384"
+        },
+        "inference.pdiparams": {
+          "bytes": 129307978,
+          "sha256": "24ca3e2e442164505e250deef59f7ee9a54ea12dd32875c9cd6155d959dc97da"
+        },
+        "inference.yml": {
+          "bytes": 1838,
+          "sha256": "d60f782a16f96afb27e8280399899a94c3e9ffc694ffb2f913ea00af1c522f1e"
+        }
+      }
+    },
+    "PP-DocLayoutV4": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-DocLayoutV4_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 1277796,
+          "sha256": "9c4cdcecfee996d8c3f209b896ed10171e5e82821e8de5fdeecdef8769a3793b"
+        },
+        "inference.pdiparams": {
+          "bytes": 135557882,
+          "sha256": "7d05848c1c8639b11c550b3579c46050079489d1dceb236e84c373ba29cbcc8b"
+        },
+        "inference.yml": {
+          "bytes": 1482,
+          "sha256": "12073ce49d0f7c96fc5ad5ebda2098267913b6b4a21fe453a9085765034ee408"
+        }
+      }
+    },
+    "PP-FormulaNet_plus-L": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-FormulaNet_plus-L_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 1650354,
+          "sha256": "ad259c4b896d99aa3479336b9121112fb40ff1ababfbf8765a3428a3b86df582"
+        },
+        "inference.pdiparams": {
+          "bytes": 727598255,
+          "sha256": "4245c39c181d1d21e472bc85c7434df9b23f177be46552c0542bf153addbc355"
+        },
+        "inference.yml": {
+          "bytes": 2244564,
+          "sha256": "afc92a2737268da0499c37b0b6741da268c369fd7424667fcfeb8fa6c7b22d30"
+        }
+      }
+    },
+    "PP-LCNet_x1_0_doc_ori": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-LCNet_x1_0_doc_ori_infer.tar",
+      "files": {
+        ".msc": {
+          "bytes": 366,
+          "sha256": "97b5d9da39f10237c3301604c38259e68ef2a8ba895fb3a28b518acb8d56a9fe"
+        },
+        ".mv": {
+          "bytes": 67,
+          "sha256": "8a35518fb5db926ff6d4a2df6f3fc833a5c528c750805e448e98d431aba1798d"
+        },
+        "config.json": {
+          "bytes": 2561,
+          "sha256": "e49f6be2fe4034232b05fb80d983a7b9bde4592d4a52812129c9a348057d3147"
+        },
+        "inference.json": {
+          "bytes": 104441,
+          "sha256": "3580978602f309c3554508dd85d4fe09b73a7e0d80d7f9e63258f5b72c390c69"
+        },
+        "inference.pdiparams": {
+          "bytes": 6754166,
+          "sha256": "e8d6e7c5d264507e40e58a655779059d616b20d7441ea22047d829eb3931989c"
+        },
+        "inference.yml": {
+          "bytes": 766,
+          "sha256": "9e195eb729a8173588cd0e8a852c8b373aa606e79e77b4ac7d8346f5426caf26"
+        },
+        "README.md": {
+          "bytes": 6831,
+          "sha256": "1575198e849fd659e26a670b877bd2b3f3e89ba98d0cfb60360f4dd40ff9c864"
+        }
+      }
+    },
+    "PP-LCNet_x1_0_table_cls": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-LCNet_x1_0_table_cls_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 104441,
+          "sha256": "43401e76ed7b0e34787533016ea4ec9193d5b5964c3f948991fc5b531651ef33"
+        },
+        "inference.pdiparams": {
+          "bytes": 6743918,
+          "sha256": "d0224afd9cfddf22da17407c6c78491baaa1f25922fbb312c9b0d2037c802db0"
+        },
+        "inference.yml": {
+          "bytes": 762,
+          "sha256": "891b1f4b0ccddaf6aca0fce8c8a38e5ab5da9f62fb9adaa7c75e161ee03bb787"
+        }
+      }
+    },
+    "PP-LCNet_x1_0_textline_ori": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-LCNet_x1_0_textline_ori_infer.tar",
+      "files": {
+        "img_textline180_demo_res.jpg": {
+          "bytes": 6897,
+          "sha256": "69aa9e920a574c44b625e3929155e7193c488447612be04dd95feed74d4e231b"
+        },
+        "img_textline180_demo_res.json": {
+          "bytes": 236,
+          "sha256": "b5da01345cee9639e44572607d0afa5292afc3d93fd7b0a2b27f60cfb8d32650"
+        },
+        "inference.json": {
+          "bytes": 104399,
+          "sha256": "b81929eeaff8e52db0fafb49c9fbfc5bc0572f81641fe0179cc52096323fb4d4"
+        },
+        "inference.pdiparams": {
+          "bytes": 6743918,
+          "sha256": "0de2bcf996cf553e2b848dd7b1769dafffc6917b1ccdf55c1d8efe7909fbf743"
+        },
+        "inference.yml": {
+          "bytes": 735,
+          "sha256": "8d5120d0e1a30a9df7ed46aa9119da3796ed066777089d1c1d705f132d5e90f9"
+        }
+      }
+    },
+    "PP-OCRv5_server_det": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_server_det_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 402480,
+          "sha256": "af5876933d8806a1b50d895867e0781e135cd92ff37381992828fc8d1b842d28"
+        },
+        "inference.pdiparams": {
+          "bytes": 87932887,
+          "sha256": "183146fe9d9910352f68482f623bcbbb9fa7b9e8fa1463b9ad288cef00524d2d"
+        },
+        "inference.yml": {
+          "bytes": 903,
+          "sha256": "28fb721efc3634fc8aa677e474b9602cb815a91cf569ef357a7a553d7b3ce685"
+        }
+      }
+    },
+    "PP-OCRv5_server_rec": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_server_rec_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 325204,
+          "sha256": "8e6e12e5d42531840310977fffb58165bf889fc5061408c5a8afdb6985f47fcb"
+        },
+        "inference.pdiparams": {
+          "bytes": 84390117,
+          "sha256": "63853f062a5f4089befc16f565a68277618e0da5cb45468b49d11079de0ada77"
+        },
+        "inference.yml": {
+          "bytes": 148345,
+          "sha256": "2c719dba044c4e2228aef8ff92f5f575394d75d24c16de096a33b7cfd902f66d"
+        }
+      }
+    },
+    "PP-OCRv6_medium_det": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_medium_det_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 312150,
+          "sha256": "0f1a7ec35da36173529c7a60238b7f7919e3831929c3f700ad90ad4896adecd5"
+        },
+        "inference.pdiparams": {
+          "bytes": 61960476,
+          "sha256": "85218d2e3d98f5a21c58b4220627be923a97aee5db3cc71f39536ab31ac53960"
+        },
+        "inference.yml": {
+          "bytes": 886,
+          "sha256": "7298d5ead546584af2504d03355f881ac7a7bc0eb1e282d3e159277c1d0af871"
+        }
+      }
+    },
+    "PP-OCRv6_medium_rec": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_medium_rec_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 221814,
+          "sha256": "0b2e25e990bd072f1bf77d59d67d508bce6c4bd44af6624e0fb27d6da2cd00e8"
+        },
+        "inference.pdiparams": {
+          "bytes": 76465087,
+          "sha256": "1b01c79a914587933f615569e75de54f2e638ebb5d3f3b3c1b38c24ede8c7319"
+        },
+        "inference.yml": {
+          "bytes": 150580,
+          "sha256": "991b700facf5b50a7de193468207d5f4255b538dde0d312ae3b7c7a9b6873129"
+        }
+      }
+    },
+    "RT-DETR-L_wired_table_cell_det": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/RT-DETR-L_wired_table_cell_det_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 1081363,
+          "sha256": "abea237f1e53d3dc3bf7ea1321dfebe78552a6070e567dfc94028b622fd575e8"
+        },
+        "inference.pdiparams": {
+          "bytes": 128841073,
+          "sha256": "357321c2845f0a035e8d118622649685a3cdb89d28b09a64e45a5a3df7a9fedc"
+        },
+        "inference.yml": {
+          "bytes": 1630,
+          "sha256": "edf6d6180f2b9e3e666c744ee5ded38a72c6ef9056cd193250e3e55ba268acef"
+        }
+      }
+    },
+    "RT-DETR-L_wireless_table_cell_det": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/RT-DETR-L_wireless_table_cell_det_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 1081363,
+          "sha256": "abea237f1e53d3dc3bf7ea1321dfebe78552a6070e567dfc94028b622fd575e8"
+        },
+        "inference.pdiparams": {
+          "bytes": 128841073,
+          "sha256": "c0f8c9ea07be8916ece73a8acf807bd21aed3ef11969b319c2dccb2406774c34"
+        },
+        "inference.yml": {
+          "bytes": 1633,
+          "sha256": "f2d0f00ea42aacc162f72a35cf54330e392a7d669e9a1b43896d3bd77a512621"
+        }
+      }
+    },
+    "SLANet_plus": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/SLANet_plus_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 315660,
+          "sha256": "aba91cd956f4a1648b0f89df94c3cf8acaa066b47e2b689d109843b40d8545a2"
+        },
+        "inference.pdiparams": {
+          "bytes": 7666515,
+          "sha256": "012986b0e2bfe90410618bfb4b7cf4fcb6c978caefd84c63c2934f8387b09ab8"
+        },
+        "inference.yml": {
+          "bytes": 2035,
+          "sha256": "8a6372d3269a6f112fe13a2da7952a84da6e112c10a3146cbb43de5bd01d19fa"
+        }
+      }
+    },
+    "SLANeXt_wired": {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/SLANeXt_wired_infer.tar",
+      "files": {
+        "inference.json": {
+          "bytes": 959302,
+          "sha256": "5b872f08e74f628ca1db8405db147e82e6e0c7cb358e101fd01cdafc946632d8"
+        },
+        "inference.pdiparams": {
+          "bytes": 364771513,
+          "sha256": "ff0362a30f707fa7d27d8453c4396b992fca287377a42d01515bca6eeb3908f5"
+        },
+        "inference.yml": {
+          "bytes": 2066,
+          "sha256": "abbbd1b4dc6b1a2e9cd34c035514da53a1a6b1ec267292b0b8802025650a33bf"
+        }
+      }
+    }
+  }
+}

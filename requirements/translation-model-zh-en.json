@@ -1,0 +1,33 @@
+{
+  "origin": "Helsinki-NLP/opus-mt-zh-en",
+  "license": "CC-BY-4.0",
+  "conversion": "crash-sv/scribe-translate-ct2",
+  "revision": "366ea5f4bd2bc417a7430006408a0c6cd72a9f91",
+  "subdir": "opus-mt-zh-en-ct2",
+  "files": {
+    "LICENSE-CC-BY-4.0.txt": [
+      18657,
+      "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    ],
+    "config.json": [
+      233,
+      "72901fbd8abd89fb5cf4a388f26fc681f5c4c58a1e1a88b30b879f107270e7ee"
+    ],
+    "model.bin": [
+      79567635,
+      "e4955858cae9542bef37424a9b79720e3db2f32501fe62264c0cd3eac6319777"
+    ],
+    "shared_vocabulary.json": [
+      1368999,
+      "55d071d6c63a2dab993f00e77077eca76573ac6964990e2e80de7462344401fb"
+    ],
+    "source.spm": [
+      804677,
+      "e27a3a1b539f4959ec72ea60e453f49156289f95d4e6000b29332efc45616203"
+    ],
+    "target.spm": [
+      806530,
+      "6a881f4717cd7265f53fea54fd3dc689c767c05338fac7a4590f3088cb2d7855"
+    ]
+  }
+}

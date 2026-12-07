@@ -1,0 +1,7 @@
+/work/
+/outputs/
+/PROGRESS.md
+/resources/LocalOCR.ico
+__pycache__/
+*.py[cod]
+.venv*/
