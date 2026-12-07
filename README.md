@@ -2,11 +2,15 @@
 
 Windows 10 / 11 x64 的简体中文本地 OCR、截图和翻译工具。目标工作流：全局快捷键 → 框选/截图 → 离线识别 → 编辑、复制或翻译。普通截图、结构化报告、复杂图文分别使用通用 OCR、PP-StructureV3、PaddleOCR-VL。OCR 不依赖云端，翻译可离线或显式选择联网服务。
 
-**当前状态：0.7.6 源码预览，暂未公开 Windows 安装包。** 离线及联网翻译保留识别到的数学公式，纯公式跳过翻译。结果与限制见 [版本记录](CHANGELOG.md)。
+**当前版本：0.7.6 预发布。** 离线及联网翻译保留识别到的数学公式，纯公式跳过翻译。结果与限制见 [版本记录](CHANGELOG.md)。
 
 - [REQUIREMENTS.md](REQUIREMENTS.md)：产品需求和验收口径。
 - [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md)：技术选型、架构、目录、分阶段测试。
 - [AGENTS.md](AGENTS.md)：维护约束与交接规则。
+
+## 下载安装
+
+在 [v0.7.6 发布页](https://github.com/scorpion19961007/LocalOCR/releases/tag/v0.7.6) 下载 `LocalOCR-0.7.6-Windows-x64.zip`，解压后运行其中的 `LocalOCR-0.7.6-Windows-x64-Setup.exe`。同页提供 ZIP 的 SHA-256 校验文件，压缩包内附 EXE 的校验值和第三方许可说明。安装程序未签名；OCR 和离线翻译模型不内置，可在软件内按需下载。
 
 ## 从源码运行
 
